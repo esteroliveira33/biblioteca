@@ -1,0 +1,18 @@
+main {
+    background-color: black;
+    color: white;
+    
+}
+
+/*.container,
+.container-fluid {
+    padding-left: 5.0rem;
+}*/
+
+.color-black {
+    color:black;
+}
+
+.border-gray {
+    border: solid 2px gray;
+}
