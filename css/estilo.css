@@ -16,3 +16,13 @@ main {
 .border-gray {
     border: solid 2px gray;
 }
+
+main {
+    background-color: rgb(55, 55, 175);
+    color:white;
+}
+
+aside {
+    background-color: rgb(55, 55, 175);
+    color:black;
+}
